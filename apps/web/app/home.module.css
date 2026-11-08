@@ -5606,6 +5606,14 @@
 .creatorCarousel {
   height: 692px;
 }
+
+/* Restore the original six-card feature section. */
+.editorialFeatures {
+  display: none;
+}
+.legacyContentTypes {
+  display: block;
+}
 .rotemPhoneScreenshot,
 .miaPhoneScreenshot,
 .noahPhoneScreenshot,

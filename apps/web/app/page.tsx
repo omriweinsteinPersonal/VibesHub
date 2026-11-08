@@ -202,6 +202,9 @@ export default function HomePage() {
               <h2 id="content-title">Everything you love, in one place.</h2>
               <p>Choose the pieces that make your page feel like you.</p>
             </div>
+            <Link href={signup}>
+              See how it works <ArrowRight size={16} aria-hidden="true" />
+            </Link>
           </div>
           <div className={styles.contentGrid}>
             <article className={`${styles.contentBlock} ${styles.linkBlock}`}>
