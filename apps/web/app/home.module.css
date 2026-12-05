@@ -5595,10 +5595,10 @@
 @media (max-width: 760px) {
   .creatorCarousel {
     --carousel-offset: 112px;
-    height: 600px;
+    height: 560px;
   }
   .creatorSlide {
-    width: min(100%, 300px);
+    width: min(100%, 280px);
   }
 }
 
@@ -5613,6 +5613,43 @@
 }
 .legacyContentTypes {
   display: block;
+}
+@media (max-width: 760px) {
+  .legacyContentTypes {
+    width: calc(100% - 32px);
+    margin-inline: auto;
+    padding: 38px 0 46px;
+  }
+  .legacyContentTypes .contentHeading h2 {
+    font-size: 28px;
+    line-height: 1.04;
+  }
+  .legacyContentTypes .contentGrid {
+    gap: 8px;
+  }
+  .legacyContentTypes .contentBlock {
+    min-height: 148px;
+    padding: 9px;
+    gap: 7px;
+    border-radius: 13px;
+  }
+  .legacyContentTypes .featureVisual,
+  .legacyContentTypes .featureMediaPreview,
+  .legacyContentTypes .featureSocialPreview,
+  .legacyContentTypes .featureCollectionPreview,
+  .legacyContentTypes .featureDesignPreview,
+  .legacyContentTypes .featureMapPreview {
+    height: 68px;
+    border-radius: 10px;
+  }
+  .legacyContentTypes .featureCopy h3 {
+    margin-bottom: 4px;
+    font-size: 15px;
+  }
+  .legacyContentTypes .featureCopy p {
+    font-size: 11px;
+    line-height: 1.25;
+  }
 }
 @media (min-width: 761px) {
   .legacyContentTypes {
@@ -5664,6 +5701,6 @@
 }
 @media (max-width: 760px) {
   .creatorCarousel {
-    height: 600px;
+    height: 560px;
   }
 }
