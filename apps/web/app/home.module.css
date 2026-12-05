@@ -5614,6 +5614,44 @@
 .legacyContentTypes {
   display: block;
 }
+@media (min-width: 761px) {
+  .legacyContentTypes {
+    width: min(1280px, calc(100% - 96px));
+    margin-inline: auto;
+    padding: 64px 0 76px;
+    border-top: 0;
+    background: transparent;
+  }
+  .legacyContentTypes .contentHeading {
+    margin-bottom: 28px;
+  }
+  .legacyContentTypes .contentHeading h2 {
+    max-width: 760px;
+    font-size: clamp(2.5rem, 4vw, 4rem);
+    letter-spacing: -0.055em;
+  }
+  .legacyContentTypes .contentGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .legacyContentTypes .contentBlock {
+    grid-template-columns: 96px minmax(0, 1fr);
+    min-height: 148px;
+    padding: 16px;
+    gap: 16px;
+    border-radius: 16px;
+  }
+  .legacyContentTypes .featureVisual,
+  .legacyContentTypes .featureMediaPreview,
+  .legacyContentTypes .featureSocialPreview,
+  .legacyContentTypes .featureCollectionPreview,
+  .legacyContentTypes .featureDesignPreview,
+  .legacyContentTypes .featureMapPreview {
+    width: 88px;
+    height: 88px;
+    border-radius: 15px;
+  }
+}
 .rotemPhoneScreenshot,
 .miaPhoneScreenshot,
 .noahPhoneScreenshot,
