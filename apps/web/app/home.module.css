@@ -2800,9 +2800,11 @@
     font-size: 32px;
   }
   .closingPhotos {
-    position: absolute;
-    right: -22px;
-    bottom: 60px;
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: max-content;
+    margin: 24px 0 0;
     opacity: 0.85;
   }
   .closingPhotos img {
@@ -2810,13 +2812,15 @@
     height: 85px;
   }
   .instagram > a {
-    right: 20px;
-    bottom: 22px;
-    left: 20px;
+    position: relative;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    margin-top: 14px;
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
     gap: 6px;
-    text-align: center;
+    text-align: left;
     line-height: 1.35;
   }
   .footer {
